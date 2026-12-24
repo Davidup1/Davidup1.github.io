@@ -1,0 +1,58 @@
+{
+  "updated": "2026-12-24 18:30 UTC",
+  "scholar_id": "gAfFuhsAAAAJ",
+  "total_citations": 121,
+  "h_index": 7,
+  "i10_index": 5,
+  "cites_per_year": {
+    "2024": 4,
+    "2025": 29,
+    "2026": 85
+  },
+  "papers": {
+    "strugglewithadversarialdefensetrydiffusion": {
+      "title": "Struggle with adversarial defense? Try diffusion",
+      "citations": 1
+    },
+    "geochronobenchmarkingandrethinkinglongtermtemporalunderstandinginremotesensing": {
+      "title": "GeoChrono: Benchmarking and Rethinking Long-Term Temporal Understanding in Remote Sensing",
+      "citations": 5
+    },
+    "selfinspacebenchmarkingselfawarenessandspatialcognitioninuavembodiedintelligence": {
+      "title": "Self in Space: Benchmarking Self-Awareness and Spatial Cognition in UAV Embodied Intelligence",
+      "citations": 10
+    },
+    "graphrhocriticalpathawareheterogeneousgraphnetworkforlonghorizonflexiblejobshopscheduling": {
+      "title": "Graph-RHO: Critical-path-aware Heterogeneous Graph Network for Long-Horizon Flexible Job-Shop Scheduling",
+      "citations": 0
+    },
+    "fedurlbertclientsplitfederatedbertformaliciousurldetection": {
+      "title": "Fed-urlBERT: Client-Split Federated BERT for Malicious URL Detection",
+      "citations": 8
+    },
+    "btcchatadvancingremotesensingbitemporalchangecaptioningwithmultimodallargelanguagemodel": {
+      "title": "BTCChat: Advancing Remote Sensing Bi-temporal Change Captioning with Multimodal Large Language Model",
+      "citations": 15
+    },
+    "continuousmultitaskpretrainingformaliciousurldetectionandwebpageclassification": {
+      "title": "Continuous multi-task pre-training for malicious URL detection and webpage classification",
+      "citations": 28
+    },
+    "unirsunifyingmultitemporalremotesensingtasksthroughvisionlanguagemodels": {
+      "title": "UniRS: Unifying multi-temporal remote sensing tasks through vision language models",
+      "citations": 29
+    },
+    "urlbertacontrastiveandadversarialpretrainedmodelforurlclassification": {
+      "title": "Urlbert: A contrastive and adversarial pre-trained model for url classification",
+      "citations": 14
+    },
+    "behavioralpropagationinfluencedbyfluctuatingpersonalityonsinglelayerlimitedcontactnetwork": {
+      "title": "Behavioral propagation influenced by fluctuating personality on single-layer limited-contact network",
+      "citations": 3
+    },
+    "fedurlbertclientsidelightweightfederatedtransformersforurlthreatanalysis": {
+      "title": "Fed-urlbert: Client-side lightweight federated transformers for url threat analysis",
+      "citations": 8
+    }
+  }
+}
